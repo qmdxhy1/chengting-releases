@@ -6,13 +6,13 @@
 
 两个版本可选（同一签名，数据互通）：
 
-- **音乐版**：`apk/chengting-1.1.8.apk`（约 2.6MB，只有音乐/听书）
-- **影视版**：GitHub Release 附件 `chengting-1.1.8-film.apk`（约 95MB，额外带 ISO/蓝光、Emby 影视库）
+- **音乐版**：`apk/chengting-1.1.9.apk`（约 2.6MB，只有音乐/听书）
+- **影视版**：GitHub Release 附件 `chengting-1.1.9-film.apk`（约 94.3MB，额外带 ISO/蓝光、Emby 影视库）
 
 App 内「检查更新」发现新版时，会弹出两个选项让你直接选音乐版或影视版。
 
 ## 更新说明
 
-正式版 1.1.8：影视库同 WebView 无感整合（复用 Aura 界面与播放内核）；底部音乐条与导航栏流畅变形动效、影视子页自动隐藏底栏、返回页面状态与滚动位置记忆；影视起播大幅提速；影视版安装包由 257MB 瘦身至约 95MB
+正式版 1.1.9：听书页全新改版（全屏轮播头图、贴边吸顶分类栏、磨砂玻璃来源切换、轮播换组频率设置与切分类防跳动）；有声书进度按集显示并与服务端跨设备按最新时间同步；修复自建书库/Emby 进度上报、B站封面加载、每日推荐来源、WebDAV 自动同步、聚合歌单刷新 Plex、MusicOps 导入查询、深色模式歌单右缘漏色、搜索页键盘误弹与白噪音律动动画
 
-<!-- LATEST {"versionCode":677,"versionName":"正式版-1.1.8","file":"apk/chengting-1.1.8.apk","fileFilm":"https://github.com/qmdxhy/chengting-releases/releases/download/v1.1.8/chengting-1.1.8-film.apk","notes":"正式版 1.1.8：影视库同 WebView 无感整合（复用 Aura 界面与播放内核）；底部音乐条与导航栏流畅变形动效、影视子页自动隐藏底栏、返回页面状态与滚动位置记忆；影视起播大幅提速；影视版安装包由 257MB 瘦身至约 95MB"} -->
+<!-- LATEST {"versionCode":689,"versionName":"正式版-1.1.9","file":"apk/chengting-1.1.9.apk","fileFilm":"https://github.com/qmdxhy/chengting-releases/releases/download/v1.1.9/chengting-1.1.9-film.apk","notes":"正式版 1.1.9：听书页全新改版（全屏轮播头图、贴边吸顶分类栏、磨砂玻璃来源切换、轮播换组频率设置与切分类防跳动）；有声书进度按集显示并与服务端跨设备按最新时间同步；修复自建书库/Emby 进度上报、B站封面加载、每日推荐来源、WebDAV 自动同步、聚合歌单刷新 Plex、MusicOps 导入查询、深色模式歌单右缘漏色、搜索页键盘误弹与白噪音律动动画"} -->
